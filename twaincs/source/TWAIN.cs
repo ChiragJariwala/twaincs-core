@@ -1013,7 +1013,7 @@ namespace TWAINWorkingGroup
                 }
                 else
                 {
-                    if (!TWAIN.Enum_TryParse(a_szDg.ToUpperInvariant().Substring(3), out dg))
+                    if (!Enum.TryParse(a_szDg.ToUpperInvariant().Substring(3), out dg))
                     {
                         TWAINWorkingGroup.Log.Error("Unrecognized dg - <" + a_szDg + ">");
                         return (TWAIN.STS.BADPROTOCOL);
@@ -1041,7 +1041,7 @@ namespace TWAINWorkingGroup
                 }
                 else
                 {
-                    if (!TWAIN.Enum_TryParse(a_szDat.ToUpperInvariant().Substring(4), out dat))
+                    if (!Enum.TryParse(a_szDat.ToUpperInvariant().Substring(4), out dat))
                     {
                         TWAINWorkingGroup.Log.Error("Unrecognized dat - <" + a_szDat + ">");
                         return (TWAIN.STS.BADPROTOCOL);
@@ -1069,7 +1069,7 @@ namespace TWAINWorkingGroup
                 }
                 else
                 {
-                    if (!TWAIN.Enum_TryParse(a_szMsg.ToUpperInvariant().Substring(4), out msg))
+                    if (!Enum.TryParse(a_szMsg.ToUpperInvariant().Substring(4), out msg))
                     {
                         TWAINWorkingGroup.Log.Error("Unrecognized msg - <" + a_szMsg + ">");
                         return (TWAIN.STS.BADPROTOCOL);
